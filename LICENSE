@@ -1,0 +1,20 @@
+# License
+
+## 1. Datasets, Schemas, Symbology & Documentation — CC BY 4.0
+
+All schemas (`schemas/*.json`), class definitions (`community_clutter_20m/*`),
+catalogs (`open_5city_showcase/*`), and documentation in this repository are
+licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)**
+license (https://creativecommons.org/licenses/by/4.0/).
+
+## 2. Validation & Packaging Scripts — Apache-2.0
+
+All software scripts under `scripts/` are licensed under the **Apache License,
+Version 2.0** (https://www.apache.org/licenses/LICENSE-2.0).
+
+## 3. Upstream Open-Government Sources
+
+Redistribution of derived elevation, orthophoto, or 3D building layers must
+preserve the mandatory upstream agency notices listed in [ATTRIBUTION.md](./ATTRIBUTION.md).
+
+Copyright 2026 RFeX (https://rfex.one)

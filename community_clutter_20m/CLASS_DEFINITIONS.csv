@@ -1,0 +1,15 @@
+id,code,name,hex,r,g,b,esa_worldcover,ipcc_class,description
+1,marine_water,Marine / Sea Water,#0B3D91,11,61,145,80 - Permanent water bodies,Wetlands / Water,"Coastal sea, estuary mouth, and marine water bodies."
+2,inland_water,Inland Water (Rivers / Lakes / Canals),#1E88E5,30,136,229,80 - Permanent water bodies,Wetlands / Water,"Rivers, reservoirs, lakes, irrigation canals, and ponds."
+3,wetland,Wetland / Tidal Flat,#26A69A,38,166,154,90 - Herbaceous wetland,Wetlands / Water,"Seasonally inundated floodplains, marshes, and tidal mudflats."
+4,mangrove,Mangrove Forest,#00796B,0,121,107,95 - Mangroves,Forest Land,Coastal and delta mangrove forest ecosystems.
+5,bare_cleared_ground,Bare Ground / Sand / Rock / Cleared,#DDD3C0,221,211,192,60 - Bare / sparse vegetation,Other Land,"Exposed soil, river sandbars, rock outcrops, and cleared sites."
+6,grassland,Grassland / Herbaceous,#C5E1A5,197,225,165,30 - Grassland,Grassland,"Natural grassland, savanna grass, and herbaceous open cover."
+7,irrigated_paddy,Irrigated Paddy / Rice Field,#A7D7C5,167,215,197,40 - Cropland,Cropland,Lowland irrigated and monsoon-flooded rice cultivation.
+8,dryland_cropland,Dryland Cropland / Agriculture,#AED581,174,213,129,40 - Cropland,Cropland,"Rainfed, upland, and seasonal non-paddy agricultural fields."
+9,shrubland,Shrubland / Scrub,#8BC34A,139,195,74,20 - Shrubland,Grassland,"Woody scrub, regrowth fallow, and low bush vegetation."
+10,open_forest,Open Forest / Woodland,#43A047,67,160,71,10 - Tree cover,Forest Land,Moderate-canopy forest and deciduous woodland.
+11,closed_forest,Closed Evergreen / Mixed Forest,#1B5E20,27,94,32,10 - Tree cover,Forest Land,"Dense, tall closed-canopy evergreen and mixed forest."
+12,plantation_orchard,Tree Plantation / Orchard,#33691E,51,105,30,10 - Tree cover (Managed),Forest Land,"Managed rubber, palm, fruit orchard, and agroforestry stands."
+13,built_up_settlements,Built-Up & Settlements,#E53935,229,57,53,50 - Built-up,Settlements,"Urban, suburban, village settlements, commercial/industrial zones, and urban open spaces."
+14,major_transport_ports,Major Transport & Ports (Roads / Rail / Air / Sea),#546E7A,84,110,122,50 - Built-up (Infrastructure),Settlements,"Primary highways, bridges, railways, airports, and seaport logistics terminals."

@@ -1,0 +1,238 @@
+{
+  "schema": "rfgeomaps.tile.catalog.v1",
+  "zone": "open",
+  "track": "A_PUBLIC",
+  "generated_utc": "2026-12-20T03:34:22.027310+00:00",
+  "tier_zoom_map": {
+    "20m": 12,
+    "10m": 13,
+    "5m": 14,
+    "2m": 15,
+    "1m": 16,
+    "0.5m": 17
+  },
+  "scenes": [
+    {
+      "scene_id": "zurich-05m-lod2",
+      "slug": "zurich_05m_lod2",
+      "name": "Zurich CBD, Switzerland (0.5m swisstopo LiDAR + LoD2)",
+      "utm_epsg": 32632,
+      "native_res_m": 0.5,
+      "has_01m_ortho": true,
+      "center": [
+        8.544221,
+        47.373045
+      ],
+      "bounds": [
+        8.538784,
+        47.369352,
+        8.549656,
+        47.376737
+      ],
+      "tiers": [
+        "20m",
+        "10m",
+        "5m",
+        "2m",
+        "1m",
+        "0.5m"
+      ],
+      "layers": [
+        "terrain-rgb",
+        "bldg-agl-rgb",
+        "veg-agl-rgb",
+        "clutter-index"
+      ],
+      "assets": [
+        "LINEAGE_AND_LICENSE_MANIFEST.json",
+        "zurich-05m-lod2.rfextwin.json",
+        "zurich_05m_lod2_buildingheight_agl_05m.cog.tif",
+        "zurich_05m_lod2_buildings_utm.gpkg",
+        "zurich_05m_lod2_clutter26_rfex3d_05m.cog.tif",
+        "zurich_05m_lod2_demo_sectors.json",
+        "zurich_05m_lod2_dtm_05m.cog.tif",
+        "zurich_05m_lod2_vegetationheight_agl_05m.cog.tif"
+      ],
+      "license": "swisstopo-Open-Data + ODbL-1.0",
+      "attribution": "Elevation & 0.1m Orthophoto: Swiss Federal Office of Topography (swisstopo Open Data: swissALTI3D 2026, swissSURFACE3D 2024, swissIMAGE 2025). Footprints: OpenStreetMap contributors (ODbL).",
+      "mmwave_3d_rt_eligible": true
+    },
+    {
+      "scene_id": "amsterdam-05m-lod22",
+      "slug": "amsterdam_05m_lod22",
+      "name": "Amsterdam Core, Netherlands (0.5m PDOK AHN + 3DBAG LoD2.2)",
+      "utm_epsg": 32631,
+      "native_res_m": 0.5,
+      "has_01m_ortho": false,
+      "center": [
+        4.890898,
+        52.370737
+      ],
+      "bounds": [
+        4.884677,
+        52.366928,
+        4.89712,
+        52.374545
+      ],
+      "tiers": [
+        "20m",
+        "10m",
+        "5m",
+        "2m",
+        "1m",
+        "0.5m"
+      ],
+      "layers": [
+        "terrain-rgb",
+        "bldg-agl-rgb",
+        "veg-agl-rgb",
+        "clutter-index"
+      ],
+      "assets": [
+        "amsterdam-05m-lod22.rfextwin.json",
+        "amsterdam_05m_lod22_buildingheight_agl_05m.cog.tif",
+        "amsterdam_05m_lod22_buildings_utm.gpkg",
+        "amsterdam_05m_lod22_clutter26_rfex3d_05m.cog.tif",
+        "amsterdam_05m_lod22_demo_sectors.json",
+        "amsterdam_05m_lod22_dtm_05m.cog.tif",
+        "amsterdam_05m_lod22_vegetationheight_agl_05m.cog.tif",
+        "LINEAGE_AND_LICENSE_MANIFEST.json"
+      ],
+      "license": "CC-BY-4.0 / CC0-1.0",
+      "attribution": "Contains 3DBAG LoD2.2 (\u00a9 3DBAG by tudelft3d and 3DGI, CC BY 4.0) and PDOK AHN 0.5m LiDAR & Luchtfoto (CC0 / CC BY 4.0).",
+      "mmwave_3d_rt_eligible": true
+    },
+    {
+      "scene_id": "auckland-1m-apac-cbd",
+      "slug": "auckland_1m_apac_cbd",
+      "name": "Auckland CBD, New Zealand (1.0m 2024 LINZ LiDAR + 6cm Ortho)",
+      "utm_epsg": 32760,
+      "native_res_m": 1.0,
+      "has_01m_ortho": true,
+      "center": [
+        174.765827,
+        -36.845608
+      ],
+      "bounds": [
+        174.761044,
+        -36.849453,
+        174.77061,
+        -36.841764
+      ],
+      "tiers": [
+        "20m",
+        "10m",
+        "5m",
+        "2m",
+        "1m"
+      ],
+      "layers": [
+        "terrain-rgb",
+        "bldg-agl-rgb",
+        "veg-agl-rgb",
+        "clutter-index"
+      ],
+      "assets": [
+        "auckland-1m-apac-cbd.rfextwin.json",
+        "auckland_1m_apac_cbd_buildingheight_agl_1m.cog.tif",
+        "auckland_1m_apac_cbd_buildings_utm.gpkg",
+        "auckland_1m_apac_cbd_clutter26_rfex3d_1m.cog.tif",
+        "auckland_1m_apac_cbd_demo_sectors.json",
+        "auckland_1m_apac_cbd_dtm_1m.cog.tif",
+        "auckland_1m_apac_cbd_vegetationheight_agl_1m.cog.tif",
+        "LINEAGE_AND_LICENSE_MANIFEST.json"
+      ],
+      "license": "CC-BY-4.0 + ODbL-1.0",
+      "attribution": "Sourced from the LINZ Data Service & AWS Open Data (Toitu Te Whenua Land Information New Zealand: 2024 1m LiDAR & 2023 0.06m Aerial Imagery, CC BY 4.0). Building footprints: OpenStreetMap contributors (ODbL).",
+      "mmwave_3d_rt_eligible": true
+    },
+    {
+      "scene_id": "tokyo-shinjuku-1m-plateau",
+      "slug": "tokyo_shinjuku_1m_plateau",
+      "name": "Tokyo Shinjuku, Japan",
+      "utm_epsg": 32654,
+      "native_res_m": 1.0,
+      "has_01m_ortho": false,
+      "center": [
+        139.691697,
+        35.689501
+      ],
+      "bounds": [
+        139.687219,
+        35.685847,
+        139.696176,
+        35.693154
+      ],
+      "tiers": [
+        "20m",
+        "10m",
+        "5m",
+        "2m",
+        "1m"
+      ],
+      "layers": [
+        "terrain-rgb",
+        "dsm-rgb",
+        "bldg-agl-rgb",
+        "veg-agl-rgb",
+        "clutter-index"
+      ],
+      "assets": [
+        "tokyo_shinjuku_1m_plateau_3d_buildings_utm.gpkg",
+        "tokyo_shinjuku_1m_plateau_buildingheight_agl_1m.cog.tif",
+        "tokyo_shinjuku_1m_plateau_clutter28_rfex3d_1m.cog.tif",
+        "tokyo_shinjuku_1m_plateau_dsm_1m.cog.tif",
+        "tokyo_shinjuku_1m_plateau_dtm_1m.cog.tif",
+        "tokyo_shinjuku_1m_plateau_openortho_rgb_1m.cog.tif",
+        "tokyo_shinjuku_1m_plateau_vegetationheight_agl_1m.cog.tif"
+      ],
+      "license": "CC-BY-4.0 + GSI-Open + ODbL-1.0",
+      "attribution": "MLIT Project PLATEAU 3D City Model (CC BY 4.0) + GSI Open Elevation + OpenStreetMap (ODbL 1.0)",
+      "mmwave_3d_rt_eligible": true
+    },
+    {
+      "scene_id": "nyc-midtown-1m-3dep",
+      "slug": "nyc_midtown_1m_3dep",
+      "name": "New York Midtown, USA",
+      "utm_epsg": 32618,
+      "native_res_m": 1.0,
+      "has_01m_ortho": false,
+      "center": [
+        -73.983197,
+        40.753599
+      ],
+      "bounds": [
+        -73.98799,
+        40.749954,
+        -73.978404,
+        40.757243
+      ],
+      "tiers": [
+        "20m",
+        "10m",
+        "5m",
+        "2m",
+        "1m"
+      ],
+      "layers": [
+        "terrain-rgb",
+        "dsm-rgb",
+        "bldg-agl-rgb",
+        "veg-agl-rgb",
+        "clutter-index"
+      ],
+      "assets": [
+        "nyc_midtown_1m_3dep_3d_buildings_utm.gpkg",
+        "nyc_midtown_1m_3dep_buildingheight_agl_1m.cog.tif",
+        "nyc_midtown_1m_3dep_clutter28_rfex3d_1m.cog.tif",
+        "nyc_midtown_1m_3dep_dsm_1m.cog.tif",
+        "nyc_midtown_1m_3dep_dtm_1m.cog.tif",
+        "nyc_midtown_1m_3dep_openortho_rgb_1m.cog.tif",
+        "nyc_midtown_1m_3dep_vegetationheight_agl_1m.cog.tif"
+      ],
+      "license": "Public-Domain-CC0 + ODbL-1.0",
+      "attribution": "USGS 3DEP LiDAR (Public Domain / CC0) + NYC Open Data 3D Building Model + OpenStreetMap (ODbL 1.0)",
+      "mmwave_3d_rt_eligible": true
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "rfgeomaps.lineage.v1",
+  "repository": "rfex-one/rfgeomaps-community-maps",
+  "release_track": "A_PUBLIC",
+  "license": {
+    "data_and_schemas": "CC-BY-4.0",
+    "scripts": "Apache-2.0",
+    "osm_vectors_component": "ODbL-1.0"
+  },
+  "datasets": [
+    {
+      "id": "myanmar_community_general_lulc_20m",
+      "title": "RFGeoMaps Community General LULC (20 m, 14-Class)",
+      "resolution_m": 20,
+      "class_count": 14,
+      "schema_file": "community_clutter_20m/CLASS_DEFINITIONS.csv",
+      "json_schema": "schemas/community_14class_schema.json",
+      "symbology": "community_clutter_20m/RFGeoMaps_LULC_2026.qml",
+      "track": "A_PUBLIC",
+      "upstream_sources": [
+        {
+          "name": "Copernicus Sentinel-2 L2A (2025-2026)",
+          "license": "Copernicus Open Access (Free, Full & Open)"
+        },
+        {
+          "name": "ESA WorldCover 2021 v200",
+          "license": "CC-BY-4.0"
+        },
+        {
+          "name": "Copernicus GLO-30 DEM (30 m open terrain baseline)",
+          "license": "Copernicus DEM License (Free, Open Commercial & Public)"
+        },
+        {
+          "name": "Overture Maps Foundation & OpenStreetMap Contributors",
+          "license": "ODbL-1.0 / CDLA-Permissive-2.0"
+        }
+      ],
+      "staged_release_assets_verified": {
+        "max_github_release_asset_bytes": 2147483648,
+        "all_assets_under_2gb": true,
+        "scope": "Yangon Region 20 m General LULC COG Starter Pack (Nationwide 14-state 20 m mosaic staged for v1.0 nationwide release)",
+        "checksum_file": "community_clutter_20m/SHA256SUMS.txt",
+        "assets": [
+          {
+            "filename": "YGN_2026_LULC_General_20m_EPSG32647_COG.tif",
+            "crs": "EPSG:32647",
+            "size_mb": 13.94,
+            "sha256": "36c71654f8c55c0c01920a678fb664ca2da3fcb4e2d0af70450f0583a0b43d64"
+          },
+          {
+            "filename": "YGN_2026_LULC_General_20m_EPSG4326_COG.tif",
+            "crs": "EPSG:4326",
+            "size_mb": 14.70,
+            "sha256": "0a238814522192b56a55e53eed32399bba9b14167caa248f5ccff0723d726a73"
+          }
+        ]
+      }
+    },
+    {
+      "id": "open_5city_3d_showcase",
+      "title": "Open-Government 5-City 3D Showcase Manifests",
+      "track": "A_PUBLIC",
+      "catalog": "open_5city_showcase/catalog.json",
+      "attribution": "open_5city_showcase/attribution.json"
+    }
+  ],
+  "eq2025_sagaing_fault_quarantine": {
+    "status": "ACTIVE",
+    "event": "28 March 2025 M7.7 Sagaing Fault Earthquake (Myanmar)",
+    "affected_corridor": [
+      "Sagaing Region",
+      "Mandalay Region",
+      "Nay Pyi Taw Union Territory",
+      "Kyaukse / Meiktila / Bago Fault Corridor"
+    ],
+    "policy": "All pre-EQ2025 elevation baselines (Copernicus GLO-30 DEM and pre-2025 optical/DSM products) within the Sagaing Fault rupture corridor are explicitly tagged as pre-earthquake reference baselines and quarantined from post-EQ2025 structural displacement, subsidence, or vertical clearance certification until post-earthquake elevation baselines are verified. Optical land-cover updates use post-2025 Sentinel-2 scenes where cloud-free coverage is available."
+  },
+  "excluded_sources": [
+    "Proprietary commercial DEMs or non-commercial academic DEM derivatives",
+    "Non-commercial cloud-free mosaic tiles",
+    "Commercial multi-class RF clutter and AGL height rasters"
+  ]
+}

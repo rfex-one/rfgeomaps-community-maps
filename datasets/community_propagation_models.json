@@ -1,0 +1,48 @@
+{
+  "schema": "rfex.community.propagation_models.v1",
+  "license": "CC-BY-4.0",
+  "purpose": "Community-extensible regional propagation, monsoon rain-rate, and terrain diffraction parameters for MW/xHaul, VSAT, COW emergency sites, and NTN satellite links.",
+  "contribution_guide": "Submit a Pull Request adding calibrated regional rain-rate, clutter loss, or diffraction models verified on open 20 m / 15 m terrain.",
+  "models": [
+    {
+      "id": "itu_p530_tropical_mm",
+      "name": "ITU-R P.530 + P.838 Monsoon Rain (Myanmar)",
+      "use_cases": ["mw_xhaul", "eband"],
+      "region": "Myanmar / SE Asia (Rain Zone P)",
+      "k_factor": 1.33,
+      "rain_rate_0_01_mm_hr": 120.0,
+      "clutter_loss_db": 6.5,
+      "fade_margin_db": 12.0
+    },
+    {
+      "id": "shan_mountain_diffraction",
+      "name": "Shan & Kachin Highland Knife-Edge Diffraction",
+      "use_cases": ["mw_xhaul", "cow_emergency"],
+      "region": "Myanmar Highland Corridors (20 m / 15 m DTM)",
+      "k_factor": 1.25,
+      "rain_rate_0_01_mm_hr": 95.0,
+      "clutter_loss_db": 8.5,
+      "fade_margin_db": 14.5
+    },
+    {
+      "id": "eband_urban_rain",
+      "name": "80 GHz E-Band Urban Short-Hop (ATPC)",
+      "use_cases": ["mw_xhaul"],
+      "region": "Yangon / Mandalay / ASEAN CBD",
+      "k_factor": 1.33,
+      "rain_rate_0_01_mm_hr": 135.0,
+      "clutter_loss_db": 3.0,
+      "fade_margin_db": 18.0
+    },
+    {
+      "id": "ntn_3gpp_38811_leo_vsat",
+      "name": "3GPP TR 38.811 NTN LEO & Emergency VSAT Slant",
+      "use_cases": ["vsat_backhaul", "ntn_satellite", "cow_emergency"],
+      "region": "Emergency Disaster Relief & Rural Backhaul",
+      "k_factor": 1.33,
+      "rain_rate_0_01_mm_hr": 110.0,
+      "clutter_loss_db": 4.0,
+      "fade_margin_db": 8.5
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+RFGeoMaps Open Community Geodata (rfex-open-geodata)
+Copyright 2026 RFeX (https://rfex.one)
+
+This repository publishes open-license (Track A Public) metadata, 14-class
+community clutter taxonomies (20 m in 2026; planned 15 m GEM-15 upgrade in
+2027), and 5-city open-government 0.5 m / 1.0 m 3D benchmark catalogs.
+
+No commercial RF clutter rasters, proprietary building-height AGL layers,
+population grids, or private internal datasets are included in this repository.

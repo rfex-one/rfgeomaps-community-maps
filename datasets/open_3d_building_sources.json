@@ -1,0 +1,42 @@
+{
+  "schema": "rfex.open_3d_building_sources.v1",
+  "license": "CC-BY-4.0",
+  "focus_city": "Yangon (and Global Open Digital Twins)",
+  "sources": [
+    {
+      "source": "Google Open Buildings 2.5D Temporal",
+      "cost_license": "Open (CC-BY 4.0)",
+      "level_3d": "2.5D Raster (4 m)",
+      "what_is_actual_in_yangon": "Actual AI-estimated building heights (in meters) across all of Yangon (2016-2023), derived from Sentinel-2 imagery.",
+      "best_use_case": "Assigning real heights to 2D building footprints city-wide."
+    },
+    {
+      "source": "Overture Maps (Buildings)",
+      "cost_license": "Open (ODbL / CDLA)",
+      "level_3d": "LOD1 Vector",
+      "what_is_actual_in_yangon": "Merges OSM, Microsoft, and Google footprints. Has actual height / num_floors for major downtown/commercial buildings; blank for most residential areas.",
+      "best_use_case": "Cleanest ready-to-use vector footprints for web/GIS digital twins."
+    },
+    {
+      "source": "OpenStreetMap (Cesium OSM / F4Map)",
+      "cost_license": "Open (ODbL)",
+      "level_3d": "LOD1-LOD2 Vector",
+      "what_is_actual_in_yangon": "Actual 3D only where mappers added height, building:levels, or roof:shape (e.g., Shwedagon, Sule, Junction City, Myanmar Plaza). Unmapped buildings use default heights.",
+      "best_use_case": "Quick web visualization of downtown landmarks."
+    },
+    {
+      "source": "GHSL (GHS-BUILT-H)",
+      "cost_license": "Open (CC-BY 4.0)",
+      "level_3d": "2.5D Grid (100 m)",
+      "what_is_actual_in_yangon": "Average building height per 100 m cell.",
+      "best_use_case": "Macro urban density, clutter modeling, or disaster exposure."
+    },
+    {
+      "source": "RFeX GeoMaps 3D Pro (Commercial Enterprise)",
+      "cost_license": "Commercial License",
+      "level_3d": "1 m / 2 m LoD1-LoD2 + Building-Level Population",
+      "what_is_actual_in_yangon": "2026-2027 Full-Metro 1,312 km2 Yangon (+ 643 km2 Mandalay Post-EQ2025, 789 km2 Nay Pyi Taw): separated bare-earth DTM, 3D buildings, canopy AGL, and 6-archetype Ground/Upper-Floor vertical population.",
+      "best_use_case": "Carrier-grade 5G Massive MIMO ray-tracing, small-cell siting, and enterprise digital twins."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema": "rfgeomaps.attribution.v1",
+  "generated_utc": "2026-12-20T03:34:22.027310+00:00",
+  "attributions": [
+    {
+      "scene_id": "zurich-05m-lod2",
+      "name": "Zurich CBD, Switzerland (0.5m swisstopo LiDAR + LoD2)",
+      "license": "swisstopo-Open-Data + ODbL-1.0",
+      "attribution": "Elevation & 0.1m Orthophoto: Swiss Federal Office of Topography (swisstopo Open Data: swissALTI3D 2026, swissSURFACE3D 2024, swissIMAGE 2025). Footprints: OpenStreetMap contributors (ODbL)."
+    },
+    {
+      "scene_id": "amsterdam-05m-lod22",
+      "name": "Amsterdam Core, Netherlands (0.5m PDOK AHN + 3DBAG LoD2.2)",
+      "license": "CC-BY-4.0 / CC0-1.0",
+      "attribution": "Contains 3DBAG LoD2.2 (\u00a9 3DBAG by tudelft3d and 3DGI, CC BY 4.0) and PDOK AHN 0.5m LiDAR & Luchtfoto (CC0 / CC BY 4.0)."
+    },
+    {
+      "scene_id": "auckland-1m-apac-cbd",
+      "name": "Auckland CBD, New Zealand (1.0m 2024 LINZ LiDAR + 6cm Ortho)",
+      "license": "CC-BY-4.0 + ODbL-1.0",
+      "attribution": "Sourced from the LINZ Data Service & AWS Open Data (Toitu Te Whenua Land Information New Zealand: 2024 1m LiDAR & 2023 0.06m Aerial Imagery, CC BY 4.0). Building footprints: OpenStreetMap contributors (ODbL)."
+    },
+    {
+      "scene_id": "tokyo-shinjuku-1m-plateau",
+      "name": "Tokyo Shinjuku, Japan",
+      "license": "CC-BY-4.0 + GSI-Open + ODbL-1.0",
+      "attribution": "MLIT Project PLATEAU 3D City Model (CC BY 4.0) + GSI Open Elevation + OpenStreetMap (ODbL 1.0)"
+    },
+    {
+      "scene_id": "nyc-midtown-1m-3dep",
+      "name": "New York Midtown, USA",
+      "license": "Public-Domain-CC0 + ODbL-1.0",
+      "attribution": "USGS 3DEP LiDAR (Public Domain / CC0) + NYC Open Data 3D Building Model + OpenStreetMap (ODbL 1.0)"
+    }
+  ]
+}

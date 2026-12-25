@@ -1,0 +1,7 @@
+# Verified SHA-256 Checksums — Staged 20 m Community General LULC Release Pack
+# Verified against local $RFEX_DATA_ROOT/RFGeoMaps_20m_Myanmar/03_Public_Community_LULC_20m/20m_Staging
+# Total raster payload: 28.64 MB (well below the 2 GB GitHub Release asset limit)
+41e8c2ec7a324ca078c5c8ebd9bf5f8907f61aea39742ff33cb15f9c2a84b5c1  CLASS_DEFINITIONS.csv
+36c71654f8c55c0c01920a678fb664ca2da3fcb4e2d0af70450f0583a0b43d64  EPSG_32647_UTM47N/YGN_2026_LULC_General_20m_EPSG32647_COG.tif
+0a238814522192b56a55e53eed32399bba9b14167caa248f5ccff0723d726a73  EPSG_4326_WGS84/YGN_2026_LULC_General_20m_EPSG4326_COG.tif
+116bec99b0675bcf8009f74def68a0b8d173b16a4ba18ad52ced99f8c3990e87  RFGeoMaps_LULC_2026.qml

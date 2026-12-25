@@ -1,0 +1,47 @@
+{
+  "schema": "rfex.global.open_baseline_cascade.v1",
+  "license": "CC-BY-4.0",
+  "strategy": "Zero self-hosted worldwide raster required today: consume official open global datasets with mandatory agency attribution for Utility Solar ESIA, rural MW/VSAT/NTN planning, and global reference basemaps.",
+  "layers": [
+    {
+      "id": "esa_worldcover_2021_10m",
+      "name": "ESA WorldCover 2021 (10 m Global Land Cover)",
+      "resolution_m": 10,
+      "license": "CC-BY-4.0",
+      "attribution": "ESA WorldCover 2021 (Zanaga et al., 2022, CC BY 4.0) — derived from Sentinel-1 & Sentinel-2.",
+      "use_cases": ["utility_solar_esia", "rural_mw_clutter_baseline"]
+    },
+    {
+      "id": "esri_io_lulc_10m",
+      "name": "Esri / Impact Observatory 10 m Annual Land Cover (2021+)",
+      "resolution_m": 10,
+      "license": "CC-BY-4.0",
+      "attribution": "Impact Observatory, Microsoft, and Esri Sentinel-2 10 m Land Use / Land Cover (CC BY 4.0).",
+      "use_cases": ["utility_solar_esia", "change_screening"]
+    },
+    {
+      "id": "copernicus_glo30",
+      "name": "Copernicus DEM GLO-30 (30 m Global Elevation)",
+      "resolution_m": 30,
+      "license": "Copernicus-Open",
+      "attribution": "Copernicus DEM GLO-30 (© DLR e.V. 2010–2014 & © Airbus Defence and Space GmbH 2014–2018, Copernicus Programme).",
+      "use_cases": ["solar_horizon_shading", "mw_fresnel_clearance", "utility_civil_slope"]
+    },
+    {
+      "id": "google_gem15",
+      "name": "Google Global Elevation Model (GEM-15)",
+      "resolution_m": 15,
+      "license": "CC-BY-4.0",
+      "attribution": "Google GEM-15 Global Elevation Model (CC BY 4.0).",
+      "use_cases": ["2027_15m_open_dtm", "mw_xhaul_corridors", "solar_shading_cascade"]
+    },
+    {
+      "id": "esri_world_imagery_view_only",
+      "name": "Esri World Imagery (View-Only Visual Backdrop)",
+      "resolution_m": 0.3,
+      "license": "View-Only Client Backdrop (No Derived Redistribution)",
+      "attribution": "Tiles © Esri, Maxar, Earthstar Geographics — rendered client-side strictly as view-only backdrop.",
+      "use_cases": ["visual_site_inspection"]
+    }
+  ]
+}
