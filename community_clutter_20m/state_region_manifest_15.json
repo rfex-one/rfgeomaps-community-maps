@@ -14,11 +14,19 @@
       "attribution": "RFGeoMaps Open Community 14-Class LULC derived from Copernicus Sentinel-2 L2A & ESA WorldCover (CC BY 4.0)"
     },
     {
-      "layer_id": "gem15_bare_earth_dtm_15m",
-      "resolution_m": 15,
+      "layer_id": "community_bare_earth_dtm_20m",
+      "resolution_m": 20,
       "license": "CC-BY-4.0",
-      "attribution": "This dataset is produced by Google (Google GEM-15 Near-Global Elevation Model, CC BY 4.0)",
+      "attribution": "RFGeoMaps 20 m Bare-Earth DTM paired directly with 20 m Open Community LULC (derived from Copernicus GLO-30 DEM, pre-EQ2025 reference baseline)",
       "seismic_baseline": "PRE_EQ2025_REFERENCE_ONLY"
+    }
+  ],
+  "optional_upstream_external_links": [
+    {
+      "name": "Google GEM-15 Near-Global Elevation Model (15 m)",
+      "license": "CC-BY-4.0",
+      "required_attribution": "This dataset is produced by Google",
+      "note": "Linked cleanly as an optional external upstream resource rather than re-hosted in this repository; subject to pre-EQ2025 seismic notice in the Sagaing Fault corridor."
     }
   ],
   "strictly_excluded": [
