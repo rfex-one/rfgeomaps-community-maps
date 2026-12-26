@@ -1,0 +1,45 @@
+{
+  "schema_version": "rfgeomaps.state_region_pack.v1",
+  "release_track": "A_PUBLIC",
+  "license": "CC-BY-4.0",
+  "country": "Myanmar",
+  "administrative_division_count": 15,
+  "administrative_division_note": "14 States & Regions + Nay Pyi Taw Union Territory (15 administrative units total)",
+  "included_open_layers": [
+    {
+      "layer_id": "community_lulc_20m_14class",
+      "resolution_m": 20,
+      "classes": 14,
+      "license": "CC-BY-4.0",
+      "attribution": "RFGeoMaps Open Community 14-Class LULC derived from Copernicus Sentinel-2 L2A & ESA WorldCover (CC BY 4.0)"
+    },
+    {
+      "layer_id": "gem15_bare_earth_dtm_15m",
+      "resolution_m": 15,
+      "license": "CC-BY-4.0",
+      "attribution": "This dataset is produced by Google (Google GEM-15 Near-Global Elevation Model, CC BY 4.0)",
+      "seismic_baseline": "PRE_EQ2025_REFERENCE_ONLY"
+    }
+  ],
+  "strictly_excluded": [
+    "CC BY-NC 4.0 datasets (e.g. Maxar Open Data post-EQ2025 imagery lives strictly in the segregated CC BY-NC 4.0 humanitarian repository)",
+    "Commercial <=10m RF clutter, calibrated building AGL heights, vegetation AGL heights, and commercial population grids"
+  ],
+  "states_and_regions": [
+    { "code": "AYY", "name": "Ayeyarwady Region", "type": "Region", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "BGO", "name": "Bago Region", "type": "Region", "eq2025_fault_corridor": true, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "CHN", "name": "Chin State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "KCN", "name": "Kachin State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "KYH", "name": "Kayah State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "KYN", "name": "Kayin State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "MDY", "name": "Mandalay Region", "type": "Region", "eq2025_fault_corridor": true, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "MGY", "name": "Magway Region", "type": "Region", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "MON", "name": "Mon State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "NPT", "name": "Nay Pyi Taw Union Territory", "type": "Union Territory", "eq2025_fault_corridor": true, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "RKE", "name": "Rakhine State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "SGG", "name": "Sagaing Region", "type": "Region", "eq2025_fault_corridor": true, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "SHN", "name": "Shan State", "type": "State", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "TNI", "name": "Tanintharyi Region", "type": "Region", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256)" },
+    { "code": "YGN", "name": "Yangon Region", "type": "Region", "eq2025_fault_corridor": false, "release_channel": "GitHub Releases (<2 GB COG + SHA-256) — Starter Pack Ready" }
+  ]
+}

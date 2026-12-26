@@ -27,6 +27,12 @@
           "license": "CC-BY-4.0"
         },
         {
+          "name": "Google GEM-15 Near-Global Elevation Model (15 m bare-earth DTM)",
+          "license": "CC-BY-4.0",
+          "required_attribution": "This dataset is produced by Google",
+          "seismic_baseline": "Pre-EQ2025 reference elevation only"
+        },
+        {
           "name": "Copernicus GLO-30 DEM (30 m open terrain baseline)",
           "license": "Copernicus DEM License (Free, Open Commercial & Public)"
         },
@@ -38,7 +44,8 @@
       "staged_release_assets_verified": {
         "max_github_release_asset_bytes": 2147483648,
         "all_assets_under_2gb": true,
-        "scope": "Yangon Region 20 m General LULC COG Starter Pack (Nationwide 14-state 20 m mosaic staged for v1.0 nationwide release)",
+        "scope": "Yangon Region 20 m General LULC COG Starter Pack + 15-Unit State/Region Rollout Manifest (14 States & Regions + Nay Pyi Taw Union Territory)",
+        "state_region_manifest": "community_clutter_20m/state_region_manifest_15.json",
         "checksum_file": "community_clutter_20m/SHA256SUMS.txt",
         "assets": [
           {
@@ -78,6 +85,7 @@
   "excluded_sources": [
     "Proprietary commercial DEMs or non-commercial academic DEM derivatives",
     "Non-commercial cloud-free mosaic tiles",
+    "CC BY-NC 4.0 crisis imagery (e.g. Maxar Open Data post-EQ2025 imagery is kept strictly in the segregated CC BY-NC 4.0 humanitarian repository)",
     "Commercial multi-class RF clutter and AGL height rasters"
   ]
 }

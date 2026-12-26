@@ -7,7 +7,7 @@ Open-license (`CC BY 4.0` data & schemas / `Apache-2.0` validation scripts) comp
 | Folder / File | Contents | License |
 | --- | --- | --- |
 | `LINEAGE_AND_LICENSE_MANIFEST.json` | Machine-readable open-data provenance, upstream attribution, SHA-256 release asset manifest, and **EQ2025 Sagaing Fault quarantine notice** | CC BY 4.0 |
-| `community_clutter_20m/` | Authoritative 14-class Open Community LULC schema (`CLASS_DEFINITIONS.csv`), QGIS symbology (`RFGeoMaps_LULC_2026.qml`), `SHA256SUMS.txt`, and lineage notes | CC BY 4.0 |
+| `community_clutter_20m/` | Authoritative 14-class Open Community LULC schema (`CLASS_DEFINITIONS.csv`), **15-Unit State/Region rollout manifest** (`state_region_manifest_15.json` — 14 States & Regions + Nay Pyi Taw), QGIS symbology (`RFGeoMaps_LULC_2026.qml`), `SHA256SUMS.txt`, and lineage notes | CC BY 4.0 |
 | `schemas/` | Machine-readable JSON Schema (`community_14class_schema.json`) for 2026 `20 m` and 2027 `15 m` GEM-15 community packs | CC BY 4.0 |
 | `open_5city_showcase/` | Public open-data catalog & attribution manifests for 5 open-government 3D cities (`Zurich 0.5m`, `Amsterdam 0.5m`, `Auckland 1m`, `Tokyo 1m`, `NYC 1m`) | CC BY 4.0 / Upstream Open |
 | `roadmap_2027_15m_gem15.md` | Public roadmap detailing the **2026 `20 m` -> 2027 `15 m` (GEM-15 aligned)** Community Clutter & Open DTM upgrade | CC BY 4.0 |
@@ -20,8 +20,9 @@ Open-license (`CC BY 4.0` data & schemas / `Apache-2.0` validation scripts) comp
 
 ## Open Community vs. Commercial Enterprise Scope
 
-- **Open Community (Free, `CC BY 4.0`):** `20 m` (2026) and planned `15 m` GEM-15 (2027) generalized 14-class LULC (single merged Class 13 `Built-Up & Settlements`) + open `20 m / 15 m` DTM + 5 open-government 3D city benchmark manifests. Ready out-of-the-box for educational GIS, NGO mapping, and Microwave / xHaul (`6-42 GHz` / `80 GHz`) Fresnel $F_1$ & LOS baseline studies.
-- **Commercial Enterprise (`rfgeomaps.com`):** Higher-resolution multi-tier urban and regional RF clutter, calibrated building/vegetation AGL height rasters, population grids, and enterprise map packs delivered under a signed Commercial Data License Agreement with full QA validation reports.
+- **Open Community (Free, `CC BY 4.0`):** `20 m` 14-class generalized Open LULC (single merged Class 13 `Built-Up & Settlements`) + **`15 m` Google GEM-15 Bare-Earth DTM** (*"This dataset is produced by Google"*, `CC BY 4.0`, tagged Pre-EQ2025 reference baseline) packaged by **15 States & Regions (`14` States/Regions + `Nay Pyi Taw Union Territory`)** + 5 open-government 3D city benchmark manifests. Ready out-of-the-box for educational GIS, NGO mapping, and Microwave / xHaul Fresnel $F_1$ & LOS baseline studies.
+- **Non-Commercial Humanitarian & Post-EQ2025 Reference (`CC BY-NC 4.0`, Segregated Repo):** Population Census Atlas and `CC BY-NC 4.0` Maxar Open Data (`opengeos/maxar-open-data` *Earthquake-Myanmar-March-2025*) STAC catalog pointers live strictly in the separate non-commercial repository [`myanmar-dop-2024-population-atlas`](https://github.com/rfex-one/myanmar-dop-2024-population-atlas) — never mixed into this `CC BY 4.0` repository.
+- **Commercial Enterprise (`rfgeomaps.com`):** Higher-resolution (`10 m / 5 m / 2 m / 1 m / 0.5 m LoD2`) urban and regional RF clutter, calibrated building/vegetation AGL height rasters, post-EQ2025 commercial updates, and enterprise population grids delivered under a signed Commercial Data License Agreement with full QA validation reports.
 
 ## Release Assets (`<2 GB` COG Packs & SHA-256 Verification)
 
